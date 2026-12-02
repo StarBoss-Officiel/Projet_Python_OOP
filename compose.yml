@@ -1,0 +1,14 @@
+services:
+  api:
+    build: .
+    container_name: supervision-api
+    ports:
+      - "8000:8000"
+    restart: unless-stopped #redémarrage si HS
+    cap_add:
+      - NET_RAW #Autorise les sockets réseau brutes pour le Ping ICMP
+    volumes:
+      - sqlite_data:/app/data
+
+volumes:
+  sqlite_data:
