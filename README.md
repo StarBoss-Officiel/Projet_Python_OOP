@@ -5,4 +5,16 @@ Projet d'Esteban pour le OOP Python.
 
 Application Python de supervision et d'administration d'infrastructures informatiques. Elle permet de gérer des équipements réseau et systèmes, de surveiller leur disponibilité et leurs ressources, de centraliser les alertes et de générer des rapports.
 
-**Technologies :** Python, FastAPI, SQLite, SNMP, Docker.
+| Technologie    | Utilisation                                    |
+| -------------- | ---------------------------------------------- |
+| Python         | Développement orienté objet                    |
+| FastAPI        | Création d'une API REST                        |
+| Pydantic       | Validation des données                         |
+| SQLite         | Stockage des données                           |
+| Paramiko       | Connexions et commandes SSH                    |
+| SNMP           | Supervision des équipements réseau             |
+| asyncio        | Exécution asynchrone des tâches de supervision |
+| JWT            | Authentification et sécurisation de l'API      |
+| Git            | Gestion des versions                           |
+| Docker         | Conteneurisation                               |
+| Docker Compose | Déploiement de l'application                   |
