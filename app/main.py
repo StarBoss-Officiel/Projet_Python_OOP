@@ -211,3 +211,21 @@ def delete_verification(equipment_name: str, command_name: str):
             }
 
     raise HTTPException(status_code=404, detail="Equipement introuvable")
+
+@app.get("/equipments/{equipment_name}/system")
+def check_system(equipment_name: str):
+    for equipment in equipments:
+        if equipment.name == equipment_name:
+            if not equipment.is_online():
+                raise HTTPException(status_code=400, detail="Equipement hors ligne")
+
+            commands = equipment.verification.get_commands(equipment.os)
+            results = {}
+
+            for name, command in commands.items():
+                status, output, error = ssh_service.execute(equipment, command)
+
+                results[name] = {"status": status, "output": output, "error": error}
+            return {"equipment": equipment.name, "results": results}
+
+    raise HTTPException(status_code=404, detail="Equipement introuvable")

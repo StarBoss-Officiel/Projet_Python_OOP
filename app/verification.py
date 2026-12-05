@@ -26,7 +26,7 @@ class Verification:
             return {}
 
     def add_command(self, os, name, command):
-        if os not in self.commands:
+        if not os in self.commands:
             self.commands[os] = {}
         self.commands[os][name] = command
 
