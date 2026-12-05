@@ -3,7 +3,7 @@ from app.equipment import Equipment
 
 class PingService:
     def ping(self, ip_address: str) -> bool:
-        commande = ["ping", "-n", "1", "-w", "2000", ip_address]
+        commande = ["ping", "-c", "1", "-W", "2", ip_address] # linux only
 
         try:
             result = subprocess.run(commande, capture_output=True,timeout=4) # capture output permet de mettre dans la variable au lieu du terminal
