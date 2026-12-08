@@ -254,7 +254,7 @@ def test_check_system(client, monkeypatch):
     )
     equipment.update_status(True)
 
-    monkeypatch.setattr(
+    monkeypatch.setattr( #permet de remplacer la fonction pour pas vraiment executer le ssh
         main.ssh_service,
         "execute",
         lambda equipment, command: (True, "Résultat de test", "")

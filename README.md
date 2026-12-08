@@ -24,3 +24,8 @@ Pour faire les tests :
 
 Allez sur le navigateur : 
 ```http://localhost:8000/docs```
+
+Tests : 
+
+```sudo docker exec -it supervision-api bash```
+```python -m pytest -v```
