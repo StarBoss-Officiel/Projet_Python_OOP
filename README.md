@@ -20,7 +20,7 @@ Application Python de supervision et d'administration d'infrastructures informat
 | Docker Compose | Déploiement de l'application                   |
 
 Pour faire les tests : 
-'''docker compose up -d````
+'''sudo docker compose up -d --build````
 
 Allez sur le navigateur : 
 ```http://localhost:8000/docs```
