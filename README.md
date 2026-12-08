@@ -10,7 +10,7 @@ Application Python de supervision et d'administration d'infrastructures informat
 | Python         | Développement orienté objet                    |
 | FastAPI        | Création d'une API REST                        |
 | Pydantic       | Validation des données                         |
-| SQLite         | Stockage des données                           |
+| SQLite/SQLAlchemy         | Stockage des données                           |
 | Paramiko       | Connexions et commandes SSH                    |
 | SNMP           | Supervision des équipements réseau             |
 | asyncio        | Exécution asynchrone des tâches de supervision |
@@ -18,3 +18,9 @@ Application Python de supervision et d'administration d'infrastructures informat
 | Git            | Gestion des versions                           |
 | Docker         | Conteneurisation                               |
 | Docker Compose | Déploiement de l'application                   |
+
+Pour faire les tests : 
+'''docker compose up -d````
+
+Allez sur le navigateur : 
+```http://localhost:8000/docs```
