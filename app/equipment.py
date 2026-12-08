@@ -20,6 +20,7 @@ class Equipment:
     ssh_username: str = ""
     ssh_password: str = ""
     status: bool = False
+    response_time_ms: float | None = None
 
     def __post_init__(self):
         if self.os not in type_os:
